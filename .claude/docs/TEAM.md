@@ -87,3 +87,4 @@ flowchart TD
 | 2026-12-22 | manager (inline, no agent) | T-20261222-1: full motion graphics video built outside this repo. |
 | 2026-12-22 | general-purpose (sonnet) x3, fresh | T-20261222-1: CEO asked for no-context feedback on the video script (beginner, short-video strategist, impatient viewer). Text only, no files touched. |
 | 2026-12-22 | manager (inline, no agent) | T-20261222-1: full line-art video of the approved one-question script, built outside this repo. |
+| 2026-12-22 | general-purpose (opus) | T-20261222-2: asked by the CEO to redo the video with far more detail and motion. |
