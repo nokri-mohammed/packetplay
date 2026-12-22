@@ -60,3 +60,4 @@
 - Synthesise one voice line per beat, so line lengths give the animation timing.
 - Kokoro (kokoro-onnx) runs well on CPU through uv, without torch.
 - Explainer video the CEO accepts: dark flat motion graphics on one evolving stage, the movement carries the explanation, arrows anchored to box edges. Show a 10-second test before building the whole thing. (T-20261222-1)
+- Explainer pacing: one message or idea per spoken sentence, with a pause after it; three greetings in two seconds was too fast to absorb. (T-20261222-1)
