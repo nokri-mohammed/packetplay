@@ -82,3 +82,4 @@ flowchart TD
 | 2026-11-15 | manager (inline, no agent) | CEO: "ok publish". Read as the GitHub release (npm not approved, package is private). Checked release-please PR #3 (0.11.0: follow camera, export fix, two display fixes; four files), squash-merged it: tag v0.11.0 and GitHub release created. | 
 | 2026-12-22 | manager (inline, no agent) | T-20261222-1: built one vertical narrated video from a packetplay scene with a local renderer and a local open-weight voice. Kept out of this repo; no packetplay code changed. |
 | 2026-12-22 | manager (inline, no agent) | T-20261222-1 version 2 on CEO feedback: a flat 2D narrated video built outside this repo. No packetplay code changed. |
+| 2026-12-22 | manager (inline, no agent) | T-20261222-1 version 3: illustrated video with AI-generated art (CEO approved), built outside this repo. |
