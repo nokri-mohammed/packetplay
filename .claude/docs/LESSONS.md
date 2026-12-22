@@ -54,3 +54,9 @@
 - The skill ships as a Claude Code plugin from the repo root: `.claude-plugin/plugin.json` and `marketplace.json` (source `./`), skill at `skills/packetplay/`. Install: `/plugin marketplace add nokri-mohammed/packetplay`, `/plugin install packetplay@packetplay`. `skills/packetplay/packetplay.js` is committed output: rerun `bun run build:skill` whenever `src/` changes (a freshness test could be added). `claude plugin validate .` checks the manifests. MCP over stdio needs no port; HTTP does. (T-20261114-30)
 - Release flow (0.9.0 done): push to main, release-please keeps a release PR, merging it tags and creates the GitHub release. Force a version with a `Release-As: x.y.z` footer on an empty `chore: release` commit. Once plugin.json carries a version, plugin users only get updates on a new release version. npm stays off: package.json is private. (T-20261114-30 follow-up)
 - Phone video (1080x1920): `export` is 16:9 only. Rendering the page at 540x960 with device scale 2 and the follow camera at about 1.45 gives readable text; timing to a voice needs a per-frame time map over `window.__packetplay.seek`, which `export` does not offer yet. (T-20261222-1)
+
+## 2026-12-22: phone videos
+- Scale the page (540x960 at 2x, follow camera) instead of squeezing a 16:9 export into 9:16.
+- Synthesise one voice line per beat, so line lengths give the animation timing.
+- Kokoro (kokoro-onnx) runs well on CPU through uv, without torch.
+- Explainer video the CEO accepts: dark flat motion graphics on one evolving stage, the movement carries the explanation, arrows anchored to box edges. Show a 10-second test before building the whole thing. (T-20261222-1)
